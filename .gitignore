@@ -1,0 +1,33 @@
+# WASM build artifacts
+*.wasm
+rubies/
+tmp/
+dist/
+pwa/dist/
+pwa/public/app.wasm
+pwa/node_modules/
+pwa/yarn.lock
+
+# Rails
+log/
+storage/
+public/assets/
+public/packs/
+.byebug_history
+
+# Bundler / build
+vendor/bundle/
+.bundle/
+build/
+
+# Flox cache
+.flox/cache/
+
+# Environment
+.env
+.env.*
+
+# Editor
+.DS_Store
+*.swp
+*.swo

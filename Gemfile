@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 7.2.3", groups: [:default, :wasm]
+gem "rails", "~> 8.1.3", groups: [:default, :wasm]
 
 gem "wasmify-rails", groups: [:development, :wasm]
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
